@@ -58,7 +58,7 @@ export const Navbar = () => {
       return (
         <a
           href={`#${item.id}`}
-          className="text-xs uppercase tracking-[0.2em] hover:text-gold transition-colors"
+          className="text-xs uppercase tracking-[0.2em] hover:text-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm py-1"
         >
           {item.name}
         </a>
@@ -68,7 +68,7 @@ export const Navbar = () => {
     return (
       <Link
         to={item.path}
-        className="text-xs uppercase tracking-[0.2em] hover:text-gold transition-colors"
+        className="text-xs uppercase tracking-[0.2em] hover:text-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm py-1"
       >
         {item.name}
       </Link>
@@ -77,6 +77,7 @@ export const Navbar = () => {
 
   return (
     <nav 
+      aria-label="Navegación principal"
       className={`fixed top-0 left-0 right-0 z-[120] transition-all duration-500 ${
         visible ? 'translate-y-0' : '-translate-y-full'
       } ${
@@ -86,19 +87,19 @@ export const Navbar = () => {
       } px-6`}
     >
       <div className="max-w-7xl mx-auto flex justify-between items-center">
-        <Link to="/">
+        <Link to="/" className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm p-1">
           <div className="flex items-center gap-2 group">
             <div className="relative w-6 h-6 flex items-center justify-center">
               {isHome ? (
-                <Camera className="w-6 h-6 text-gold" />
+                <Camera className="w-6 h-6 text-gold" aria-hidden="true" />
               ) : (
-                <ArrowLeft className="w-6 h-6 text-gold group-hover:-translate-x-1 transition-transform" />
+                <ArrowLeft className="w-6 h-6 text-gold group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
               )}
             </div>
             <div className="flex flex-col">
               <span className="font-serif text-xl tracking-widest uppercase leading-none">CGS</span>
               {!isHome && (
-                <span className="text-[8px] uppercase tracking-[0.3em] text-gold/60 mt-1 leading-none">Volver</span>
+                <span className="text-[8px] uppercase tracking-[0.3em] text-gold/85 mt-1 leading-none">Volver</span>
               )}
             </div>
           </div>
@@ -113,10 +114,13 @@ export const Navbar = () => {
         </div>
 
         <button 
-          className="md:hidden text-white"
+          type="button"
+          className="md:hidden text-white p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm"
           onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={isOpen}
         >
-          {isOpen ? <X /> : <Menu />}
+          {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </div>
 

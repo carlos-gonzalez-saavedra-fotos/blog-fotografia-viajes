@@ -9,6 +9,7 @@ import {
   SITE_DEFAULT_IMAGE,
   buildReviewSeoData,
   getGalleryItems,
+  getRelatedChronicles,
 } from '../src/utils/seo';
 import { Viaje, Photo } from '../src/types';
 
@@ -115,11 +116,11 @@ function renderFooterHtml(): string {
     </footer>`;
 }
 
-function renderReviewPageHtml(template: string, viaje: PrerenderItem): string {
+function renderReviewPageHtml(template: string, viaje: PrerenderItem, allItems: PrerenderItem[]): string {
   const seo = buildReviewSeoData(viaje);
   const heroOptUrl = getOptimizedImageUrl(seo.heroImage, { width: 1920, crop: 'limit' });
   const galleryItems = getGalleryItems(viaje);
-  const displayedGallery = seo.esTematica ? galleryItems : galleryItems.slice(0, 6);
+  const relatedChronicles = getRelatedChronicles(viaje, allItems, 3);
 
   const preloadHtml = `    <link rel="preload" as="image" href="${escapeHtml(heroOptUrl)}" fetchpriority="high" />`;
 
@@ -167,32 +168,61 @@ function renderReviewPageHtml(template: string, viaje: PrerenderItem): string {
                     <h2 class="font-serif text-2xl text-white">Colección (${galleryItems.length})</h2>
                   </div>
                 </div>
-                <div class="grid grid-cols-2 md:grid-cols-3 gap-2">
-                  ${displayedGallery
-                    .map((item, i) => {
+                <div class="columns-2 md:columns-3 gap-3">
+                  ${galleryItems
+                    .map((item) => {
                       const thumbUrl = getOptimizedImageUrl(item.url, {
-                        width: 400,
-                        height: 400,
-                        crop: 'fill',
+                        width: 720,
+                        crop: 'limit',
                       });
                       const loc = item.location || viaje.ubicacion;
                       const altText =
                         item.alt ||
                         item.caption ||
                         `${viaje.titulo}${loc ? ` — ${loc}` : ''}`;
-                      const isLast = !seo.esTematica && i === 5 && galleryItems.length > 6;
-                      return `<figure class="m-0 aspect-square overflow-hidden relative group bg-neutral-900">
-                    <img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(altText)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="400" height="400" class="w-full h-full object-cover grayscale" />
-                    ${
-                      isLast
-                        ? `<div class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-center p-4"><p class="text-gold text-[10px] uppercase tracking-[0.3em] mb-2">Galería Completa</p><p class="text-2xl font-serif text-white">+${galleryItems.length - 5}</p></div>`
-                        : `<figcaption class="sr-only">${escapeHtml(item.caption || altText)}${loc ? ` (${escapeHtml(loc)})` : ''}</figcaption>`
-                    }
+                      return `<figure class="m-0 mb-3 break-inside-avoid overflow-hidden relative group bg-neutral-950">
+                    <img src="${escapeHtml(thumbUrl)}" alt="${escapeHtml(altText)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="720" class="w-full h-auto block object-contain grayscale" />
+                    <figcaption class="sr-only">${escapeHtml(item.caption || altText)}${loc ? ` (${escapeHtml(loc)})` : ''}</figcaption>
                   </figure>`;
                     })
                     .join('\n                  ')}
                 </div>
               </div>`
+      : '';
+
+  const relatedHtml =
+    relatedChronicles.length > 0
+      ? `<section aria-labelledby="otras-cronicas-heading" class="mt-24 pt-16 border-t border-white/10">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+              <div>
+                <p class="text-gold text-[10px] uppercase tracking-[0.35em] mb-2">Seguir recorriendo</p>
+                <h2 id="otras-cronicas-heading" class="font-serif text-2xl md:text-3xl text-white">Otras crónicas</h2>
+              </div>
+              <a href="/explorar" class="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-white/70 hover:text-gold transition-colors">Explorar archivo →</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${relatedChronicles
+                .map((rel) => {
+                  const relImg = getOptimizedImageUrl(rel.urlImagen || rel.url, {
+                    width: 480,
+                    height: 300,
+                    crop: 'fill',
+                  });
+                  const relMeta = [rel.fecha, rel.categoria].filter(Boolean).join(' · ');
+                  return `<a href="/viaje/${escapeHtml(rel.id)}" class="group block border border-white/10 hover:border-gold/40 bg-white/[0.02] transition-all duration-500">
+                <div class="aspect-[16/10] overflow-hidden bg-neutral-950">
+                  <img src="${escapeHtml(relImg)}" alt="${escapeHtml(`${rel.titulo} — ${rel.ubicacion}`)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="300" class="w-full h-full object-cover grayscale" />
+                </div>
+                <div class="p-5 space-y-2">
+                  <p class="text-[10px] uppercase tracking-[0.2em] text-gold truncate">${escapeHtml(rel.ubicacion)}</p>
+                  <h3 class="font-serif text-lg text-white">${escapeHtml(rel.titulo)}</h3>
+                  ${relMeta ? `<p class="text-xs text-white/65 tracking-wide">${escapeHtml(relMeta)}</p>` : ''}
+                </div>
+              </a>`;
+                })
+                .join('\n              ')}
+            </div>
+          </section>`
       : '';
 
   const rootHtml = `<div id="root">
@@ -207,34 +237,35 @@ function renderReviewPageHtml(template: string, viaje: PrerenderItem): string {
           </div>
         </div>
         <main class="max-w-6xl mx-auto px-6 py-24">
-          <a href="${seo.esTematica ? '/#galeria' : '/#viajes'}" class="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-white/50 mb-12">Volver a ${seo.esTematica ? 'Galería' : 'Viajes'}</a>
+          <a href="${seo.esTematica ? '/#galeria' : '/#viajes'}" class="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-white/70 mb-12">Volver a ${seo.esTematica ? 'Galería' : 'Viajes'}</a>
           <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
             <aside class="md:col-span-1 space-y-12">
               <div class="space-y-4">
                 <p class="text-[10px] uppercase tracking-[0.3em] text-gold">Fecha</p>
-                <p class="text-sm text-white/60 tracking-wider">${escapeHtml(viaje.fecha || 'Próximamente')}</p>
+                <p class="text-sm text-white/80 tracking-wider">${escapeHtml(viaje.fecha || 'Próximamente')}</p>
               </div>
               ${
                 viaje.categoria
-                  ? `<div class="space-y-4"><p class="text-[10px] uppercase tracking-[0.3em] text-gold">Categoría</p><p class="text-sm text-white/60 tracking-wider">${escapeHtml(viaje.categoria)}</p></div>`
+                  ? `<div class="space-y-4"><p class="text-[10px] uppercase tracking-[0.3em] text-gold">Categoría</p><p class="text-sm text-white/80 tracking-wider">${escapeHtml(viaje.categoria)}</p></div>`
                   : ''
               }
               ${
                 viaje.equipo
-                  ? `<div class="space-y-4"><p class="text-[10px] uppercase tracking-[0.3em] text-gold">Equipo</p><p class="text-sm text-white/60 tracking-wider">${escapeHtml(viaje.equipo)}</p></div>`
+                  ? `<div class="space-y-4"><p class="text-[10px] uppercase tracking-[0.3em] text-gold">Equipo</p><p class="text-sm text-white/80 tracking-wider">${escapeHtml(viaje.equipo)}</p></div>`
                   : ''
               }
             </aside>
             <article class="md:col-span-3 space-y-16">
               ${
                 showResumen
-                  ? `<div class="border-l-2 border-gold/60 pl-6 py-2"><p class="font-serif italic text-xl md:text-2xl text-gold/90 leading-relaxed font-normal">"${escapeHtml(viaje.resumen)}"</p></div>`
+                  ? `<div class="border-l-2 border-gold/60 pl-6 py-2"><p class="font-serif italic text-xl md:text-2xl text-gold/95 leading-relaxed font-normal">"${escapeHtml(viaje.resumen)}"</p></div>`
                   : ''
               }
               ${paragraphs ? `<div class="prose prose-invert prose-lg max-w-none">${paragraphs}</div>` : ''}
               ${galleryHtml}
             </article>
           </div>
+          ${relatedHtml}
         </main>
         ${renderFooterHtml()}
       </div>
@@ -314,9 +345,9 @@ function renderExplorePageHtml(template: string): string {
 
 function renderLegalPageHtml(template: string): string {
   const canonicalUrl = `${SITE_BASE_URL}/aviso-legal`;
-  const title = `Aviso Legal | ${SITE_AUTHOR_NAME}`;
+  const title = `Aviso Legal y Privacidad | ${SITE_AUTHOR_NAME}`;
   const description =
-    'Aviso legal y condiciones de uso del sitio web de Carlos González Saavedra. Información sobre propiedad intelectual y protección de datos.';
+    'Aviso legal, política de privacidad y uso de analítica del sitio web de Carlos González Saavedra. Información sobre propiedad intelectual y tratamiento técnico de datos.';
 
   const seoHeadHtml = `    <title>${escapeHtml(title)}</title>
     <meta name="robots" content="index, follow" />
@@ -332,23 +363,28 @@ function renderLegalPageHtml(template: string): string {
   const rootHtml = `<div id="root">
       ${renderNavbarHtml(false)}
       <main class="min-h-screen bg-black text-white pt-32 pb-24 px-6">
-        <div class="max-w-3xl mx-auto space-y-12 text-white/70 leading-relaxed font-light">
-          <h1 class="font-serif text-4xl md:text-5xl text-white mb-12 tracking-tight">Aviso Legal</h1>
+        <div class="max-w-3xl mx-auto space-y-12 text-white/80 leading-relaxed font-light">
+          <h1 class="font-serif text-4xl md:text-5xl text-white mb-12 tracking-tight">Aviso Legal y Privacidad</h1>
           <section>
             <h2 class="text-white font-serif text-xl mb-4 uppercase tracking-widest">1. Propiedad Intelectual</h2>
-            <p>Todo el contenido de este sitio web, incluyendo textos, fotografías, gráficos, logotipos e iconos, es propiedad exclusiva de <strong>${escapeHtml(SITE_AUTHOR_NAME)}</strong>, a menos que se indique lo contrario.</p>
+            <p>Todo el contenido de este sitio web, incluyendo textos, fotografías, gráficos, logotipos e iconos, es propiedad exclusiva de <strong>${escapeHtml(SITE_AUTHOR_NAME)}</strong>, a menos que se indique lo contrario. Queda prohibida la reproducción, distribución, comunicación pública o transformación de cualquier contenido de esta web sin la autorización expresa y por escrito del autor.</p>
           </section>
           <section>
             <h2 class="text-white font-serif text-xl mb-4 uppercase tracking-widest">2. Uso de las Imágenes</h2>
-            <p>Las fotografías presentadas en este portafolio son el resultado de un trabajo creativo personal. El uso no autorizado de las mismas constituye una infracción de los derechos de autor.</p>
+            <p>Las fotografías presentadas en este portafolio son el resultado de un trabajo creativo personal. El uso no autorizado de las mismas en otros sitios web, redes sociales o medios impresos constituye una infracción de los derechos de autor. Si desea utilizar alguna imagen para fines educativos o de difusión cultural, por favor contacte directamente con el autor para obtener el permiso correspondiente.</p>
           </section>
           <section>
             <h2 class="text-white font-serif text-xl mb-4 uppercase tracking-widest">3. Responsabilidad</h2>
-            <p>El autor no se hace responsable de los errores u omisiones en los contenidos de este sitio web.</p>
+            <p>El autor no se hace responsable de los errores u omisiones en los contenidos de este sitio web, ni de los daños que pudieran derivarse de la utilización de la información aquí contenida. Los enlaces a sitios externos se proporcionan únicamente para conveniencia del usuario y no implican aprobación del contenido de dichos sitios.</p>
           </section>
           <section>
-            <h2 class="text-white font-serif text-xl mb-4 uppercase tracking-widest">4. Protección de Datos</h2>
-            <p>Este sitio web no recopila datos personales de los usuarios de forma automatizada.</p>
+            <h2 class="text-white font-serif text-xl mb-4 uppercase tracking-widest">4. Protección de Datos y Analítica</h2>
+            <p class="mb-4">Este sitio web es un portafolio personal sin finalidad comercial, sin formularios de registro y sin perfiles de usuario. El autor no solicita ni recopila datos identificativos directos de los visitantes (como nombre o correo electrónico), salvo los que alguien decida enviar voluntariamente a través de los canales sociales enlazados.</p>
+            <p>Con el único propósito de obtener estadísticas agregadas de lectura y funcionamiento (como páginas visitadas, país o región aproximada, navegador y tipo de dispositivo), esta web utiliza <strong>Google Analytics 4 (GA4)</strong>, un servicio de analítica web prestado por Google LLC que puede emplear cookies o identificadores técnicos de sesión. Puede restringir, bloquear o eliminar estas cookies en cualquier momento desde la configuración de su navegador o mediante los complementos oficiales de inhabilitación de Google Analytics.</p>
+          </section>
+          <section>
+            <h2 class="text-white font-serif text-xl mb-4 uppercase tracking-widest">5. Servicios Técnicos de Terceros</h2>
+            <p>Para ofrecer una carga segura y estable de las crónicas y fotografías, el sitio se apoya en proveedores técnicos de infraestructura como <strong>Vercel</strong> (alojamiento web y registros técnicos de red), <strong>Cloudinary</strong> (entrega optimizada de imágenes) y <strong>Google Fonts</strong> (tipografías). Estos servicios pueden procesar datos técnicos estrictamente necesarios para la transmisión del contenido (como la dirección IP y cabeceras del navegador).</p>
           </section>
         </div>
       </main>
@@ -473,7 +509,7 @@ function run() {
   for (const item of allItems) {
     const outDir = path.join(DIST_DIR, 'viaje', item.id);
     fs.mkdirSync(outDir, { recursive: true });
-    const html = renderReviewPageHtml(template, item);
+    const html = renderReviewPageHtml(template, item, allItems);
     fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
   }
 

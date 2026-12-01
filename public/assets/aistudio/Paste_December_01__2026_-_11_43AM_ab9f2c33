@@ -1,0 +1,1161 @@
+# **Auditoría integral de Carlos González Saavedra — Fotografía & Relatos de Viaje**
+
+**Auditoría de diseño, experiencia de usuario, arquitectura, código, SEO y contenidos**
+
+He revisado la página principal, la estructura de navegación, varias páginas de relatos de viaje, la presentación de las galerías fotográficas y la información legal del sitio [carlos-gonzalez-saavedra.vercel.app](https://carlos-gonzalez-saavedra.vercel.app/?utm_source=chatgpt.com).
+
+# **7,8/10**
+
+Valoración global
+
+Un proyecto con personalidad editorial y un archivo fotográfico valioso.
+
+El mayor margen de mejora está en la experiencia de navegación, la jerarquía visual, la accesibilidad y la optimización técnica.
+
+La auditoría se basa en la inspección web accesible, el contenido indexable, las rutas navegables y la estructura observable. No he podido ejecutar una batería real de Lighthouse, inspeccionar el DOM completo en DevTools, medir tiempos de carga desde dispositivos ni auditar el repositorio, por lo que distinguiré los problemas comprobados de los aspectos técnicos que deben verificarse.
+
+# **1. Diagnóstico ejecutivo**
+
+Lo que funciona bien
+
+- Identidad autoral: el sitio tiene una voz, una temática y una sensibilidad reconocibles.
+- Contenido original: fotografías, relatos y archivo histórico que difícilmente se pueden replicar.
+- Coherencia temática: fotografía, viaje, cultura y contemplación forman un universo editorial consistente.
+- Profundidad: no es un portfolio vacío; existe material para construir una experiencia de exploración.
+- Arquitectura de contenidos: los viajes y el archivo visual ya tienen una organización que permite crecer.
+
+Lo que mejoraría prioritariamente
+
+- La página principal necesita una jerarquía visual más deliberada.
+- El archivo fotográfico debería tener mayor protagonismo como producto en sí mismo.
+- La navegación podría ser más intuitiva y facilitar la exploración temática.
+- Las galerías deberían ofrecer una experiencia visual más inmersiva y sofisticada.
+- Hay oportunidades de mejora en SEO semántico, accesibilidad y rendimiento.
+- La información legal y la política de privacidad merecen una revisión.
+
+Mi conclusión:
+
+No rediseñaría la web desde cero. Conservaría la identidad y el contenido, pero realizaría una evolución importante del diseño y de la arquitectura de experiencia. La web debería sentirse menos como un listado de contenidos y más como una revista fotográfica digital o un libro de autor que se puede recorrer.
+
+# **2. Diseño visual (UI)**
+
+## **2.1. La identidad visual: un buen punto de partida, pero con recorrido**
+
+La web transmite una identidad vinculada a la fotografía, los viajes, la cultura y la contemplación. Esto es una ventaja enorme.
+
+Sin embargo, en un proyecto fotográfico el diseño no debería limitarse a servir de soporte a las imágenes: debe convertirse en un sistema que las amplifique.
+
+El objetivo estético que propondría:
+
+Una revista de fotografía contemporánea, un archivo cultural y un cuaderno de viajes de autor.
+
+[25 Editorial Website Design Examples For Inspiration](https://images.openai.com/static-rsc-4/8k5bxHg7YS721su8Ien5uLbJjcxWoYlMERrw7rogpnAOYfK24Y2VpMi304uMz1-Z2FW6SZLRw7sKh6nDCYH6kqkoLath7ifDgCnVh7nRVVvPYH9GbQUMwY3A-vF8hbDIKZPsKE_So4KOHhC5CtA94jfPJKXAhNf_R_36TAK8854?purpose=inline)
+
+[Recto — Photography Portfolio HTML Template](https://images.openai.com/static-rsc-4/JD02oaFNbKUkxQAyUzf_MVvtnO92mgpZodkZJMHPo2fsitOPLM1qwDRLKLAMYGn3OnFU-1rOrr-RpPN4hD6BfiSq1Cu2knmwc_U_QBL9y9oqX-g3I3yruFmjTGfzF8fjsHPq9V3_L7MRx_8rU8KjCd2CHm-PE9LDJbVpW2LwTc0?purpose=inline)
+
+[MunariDesign — Photo Works](https://images.openai.com/static-rsc-4/yrp3PP-qTa3AjsWpSEFXRnCHX7Ai-ycowxKRU3b_83kesKA1QTMaDKr5wp_l3PdticaPl3j6NPD8zXcgdeEZoFG3lH-jX9946xwm73j6k0EbnTrT7-cot3ogzA3V1uQ_3gz1M9PMn_bgv2DKK6ahvFSd8VEcIPnO8hqzaUaovwI?purpose=inline)
+
+13
+
+### **Aspectos que revisaría**
+
+| Elemento         | Diagnóstico                                                  | Mejora                                                          |
+| ---------------- | ------------------------------------------------------------ | --------------------------------------------------------------- |
+| Jerarquía visual | El contenido parece estructurado de manera muy lineal.       | Introducir niveles visuales más marcados.                       |
+| Tipografía       | El sistema tipográfico debe reforzar la identidad editorial. | Contrastar serif editorial y sans-serif funcional.              |
+| Espaciado        | Puede existir oportunidad para dar más aire entre bloques.   | Usar una escala de espacios consistente.                        |
+| Color            | Evitar competir con el color de las fotografías.             | Paleta neutra, con acentos muy controlados.                     |
+| Composición      | El contenido puede ganar dinamismo visual.                   | Variar proporciones, anchuras y ritmos de las imágenes.         |
+| Consistencia     | El conjunto debe sentirse como un sistema único.             | Unificar patrones de tarjetas, encabezados, enlaces y galerías. |
+
+### **Mi propuesta cromática**
+
+\#F5F3EE
+
+Fondo cálido
+
+\#FFFFFF
+
+Superficie
+
+\#20211F
+
+Texto
+
+\#77766F
+
+Secundario
+
+\#9B7653
+
+Acento
+
+Paleta orientativa, no una medición de los colores actuales. El acento se utilizaría de forma discreta, evitando una interfaz excesivamente decorativa.
+
+### **Tipografía sugerida**
+
+TITULARES / IDENTIDAD EDITORIAL
+
+# La belleza de mirar despacio.
+
+Serif elegante, de contraste moderado, con carácter literario.
+
+NAVEGACIÓN / INTERFAZ / METADATOS
+
+## **Fotografía, viajes, cultura y memoria.**
+
+Sans-serif limpia, funcional y de buena legibilidad.
+
+Posibles combinaciones:
+
+- DM Sans + Cormorant Garamond
+- Manrope + Lora
+- Inter + Playfair Display
+
+La combinación de una serif editorial para los títulos y una sans-serif para la interfaz ayudaría a separar visualmente el carácter literario del contenido funcional.
+
+## **2.2. La página principal: demasiado contenido para una única lógica de presentación**
+
+La página principal presenta dos grandes ámbitos:
+
+- Sendas y relatos: viajes, crónicas y fotografías.
+- Archivo visual: series fotográficas de diferentes años y temas.
+
+Esta estructura es acertada desde el punto de vista conceptual. En la página principal se pueden encontrar, por ejemplo, relatos de Basilea, Burdeos, Malmö-Copenhague, Viena, Berlín, Ámsterdam, Galicia y otros destinos, junto con un archivo que se extiende por diferentes años y series.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Fotografía & Relatos de Viaje
+
+
+
+El problema que resolvería: la densidad de contenido puede acabar diluyendo la relevancia de cada pieza.
+
+Una página con tantos contenidos necesita un sistema de selección, ritmo y jerarquía. No basta con que todo esté disponible: hay que conseguir que el visitante descubra qué merece su atención.
+
+### **Cómo reorganizaría la portada**
+
+CGS
+
+FOTOGRAFÍA · VIAJES · CULTURA
+
+Una mirada personal al mundo.
+
+# Fotografías, viajes y otras formas de contemplar.
+
+Imágenes y relatos de lugares, personas, arquitectura, cultura y momentos cotidianos.
+
+IMAGEN DE PORTADA A GRAN FORMATO
+
+Una fotografía excepcional, sin texto superpuesto excesivo.
+
+Explorar fotografía
+
+Leer relatos
+
+1\. Hero editorial: identidad, fotografía y dos acciones principales.
+
+# Una selección de imágenes
+
+No mostrar todo el archivo. Mostrar una selección curada.
+
+Serie destacada
+
+Serie destacada
+
+2\. Selección de fotografía: presentación visual, no catálogo exhaustivo.
+
+# Cuadernos de viaje
+
+Burdeos y sus virtudes
+
+Ciudad, arquitectura y memoria
+
+Praga en dos momentos
+
+Un viaje a través del tiempo
+
+3\. Relatos: menos entradas, más personalidad en cada tarjeta.
+
+# Archivo fotográfico
+
+Explorar por año, temática o lugar.
+
+2015 — 2025 · Escenas urbanas · Arte · Personas
+
+4\. Archivo: una puerta de acceso, no un listado interminable.
+
+# Mirar, viajar, recordar.
+
+Una breve presentación personal del autor, su mirada y su relación con la fotografía.
+
+5\. Presentación del autor.
+
+Esquema conceptual de una posible nueva portada, no una reproducción exacta de la web actual.
+
+### **Recomendaciones concretas para la portada**
+
+1. Reducir la exposición de contenidos simultáneos. Seleccionar 6–8 viajes destacados en lugar de presentar todos con el mismo peso visual.
+2. Crear un hero de verdad. Una imagen grande, con una frase corta y una navegación clara.
+3. Introducir módulos editoriales. Una fotografía destacada, un relato reciente, una serie temática.
+4. Reservar la portada para descubrimiento. El archivo completo debe estar a un clic, pero no necesariamente desplegado por completo.
+5. Crear un ritmo visual. Alternar fotografía, texto, espacio en blanco y bloques de contenido.
+
+# **3. Navegación y experiencia de usuario (UX)**
+
+## **3.1. Arquitectura de información**
+
+La web tiene dos colecciones con naturalezas distintas que no deberían confundirse:
+
+- Relatos de viaje: contenido narrativo, contextual y secuencial.
+- Fotografía: contenido principalmente visual, contemplativo y exploratorio.
+
+Esta separación debe ser el principio rector de toda la navegación.
+
+### **Propuesta de navegación principal**
+
+CGS
+
+Fotografía & Relatos
+
+Inicio
+
+Fotografía
+
+Viajes
+
+Archivo
+
+Sobre mí
+
+Una propuesta de navegación conceptual para la web, no una afirmación de que la barra actual tenga este diseño.
+
+### **¿Qué cambiaría?**
+
+| Sección    | Función                        | Propuesta                          |
+| ---------- | ------------------------------ | ---------------------------------- |
+| Inicio     | Presentación y descubrimiento. | Portada editorial.                 |
+| Fotografía | Explorar imágenes.             | Galería visual con filtros.        |
+| Viajes     | Leer crónicas.                 | Índice de destinos y relatos.      |
+| Archivo    | Recuperar material antiguo.    | Navegación cronológica y temática. |
+| Sobre mí   | Conocer al autor.              | Presentación personal y artística. |
+
+No considero imprescindible tener cinco opciones si la navegación actual es más sencilla; la idea es que el usuario comprenda rápidamente qué tipo de contenido encontrará.
+
+## **3.2. Navegación del archivo: uno de los grandes potenciales de la web**
+
+El archivo es posiblemente uno de los activos más importantes del proyecto.
+
+La web muestra series como *Escenas 2023*, *Escenas 2024*, *Escenas 2025*, *Escenas 2012*, *Escenas 1995-2004*, además de colecciones como *Personas en museos*, *La estética del deporte* y *Escultura y Vanguardia Jean Arp*.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Fotografía & Relatos de Viaje
+
+
+
+El problema de un archivo muy extenso no es su tamaño. El problema es que el usuario no disponga de mecanismos para orientarse.
+
+### **Implementaría cuatro formas de exploración**
+
+1\. Por año
+
+Una cronología o selector de años.
+
+2025
+
+2024
+
+2023
+
+2022
+
+2021
+
+2020
+
+2019
+
+2018
+
+2\. Por temática
+
+Una clasificación que facilite descubrir imágenes relacionadas.
+
+Arquitectura
+
+Personas
+
+Arte
+
+Paisaje
+
+Cultura
+
+Deporte
+
+Vida urbana
+
+3\. Por localización
+
+Continentes, países, ciudades o regiones.
+
+Europa
+
+España
+
+Barcelona
+
+Venezuela
+
+Países Bajos
+
+4\. Por series
+
+Colecciones concebidas como unidades visuales.
+
+Escenas · Personas en museos · La estética del deporte
+
+Representación conceptual de los filtros que podría incorporar el archivo.
+
+### **¿Qué filtros priorizaría?**
+
+No implementaría todos simultáneamente.
+
+Fase 1: año, colección y lugar.
+
+Fase 2: etiquetas temáticas y búsqueda textual.
+
+Fase 3: mapa fotográfico y recomendaciones de colecciones relacionadas.
+
+## **3.3. Usabilidad de las tarjetas de viajes**
+
+La página principal contiene tarjetas de viaje con localización, título, extracto y enlaces a reseña y galería. Es una estructura funcional y tiene una ventaja: separa la lectura del contenido visual.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Fotografía & Relatos de Viaje
+
+
+
+Pero hay una oportunidad importante.
+
+La tarjeta debe ser una invitación a descubrir, no una ficha informativa.
+
+### **Mejoras que implementaría**
+
+- Una fotografía de portada más prominente.
+- Localización en un nivel secundario.
+- Título con mayor protagonismo.
+- Extracto de menor longitud, cuidadosamente seleccionado.
+- Un único CTA principal visible.
+- El acceso a galería y relato como acciones diferenciadas.
+- Hover sutil, no excesivamente animado.
+- Un comportamiento consistente en móvil.
+
+Fotografía panorámica del destino
+
+BURDEOS · FRANCIA
+
+# Burdeos y sus virtudes
+
+Una ciudad que ha sabido reconciliar la arquitectura, la vida urbana y el paso del tiempo.
+
+Leer el relato
+
+Ver fotografías ↗
+
+Ejemplo conceptual de tarjeta editorial.
+
+# **4. Las galerías fotográficas**
+
+Esta es, en mi opinión, la zona que más puede elevar la calidad percibida de la web.
+
+He inspeccionado páginas de viaje que contienen colecciones fotográficas amplias. Por ejemplo, el relato de Basilea muestra una colección de 23 imágenes, y el de Ámsterdam una colección de 25. En ambos casos, la página contextualiza las fotografías con texto y datos del viaje.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Carlos González Saavedra+1
+
+
+
+Esto es muy valioso, pero las galerías deben estar diseñadas para que las fotografías sean el verdadero protagonista.
+
+[Shots — Framer Template for Photographers - Awwwards Market](https://images.openai.com/static-rsc-4/hKeoSi0VrY9_MpW0eKzRXjNmaFoFe3zr5qbk0Qw9-aivKRuDEMz5XieVGCbupCT_5nSzz2lkN0KY4_eXoCA4ZFy0s-09XS1ksa8kQcmNasEpqnWhXnfDI-e8bpdZX59kaA5uDqMqVZ_xaOCqDWOjK5VDkigdalZEHfVqir8x3pc?purpose=inline)
+
+[Jeroen Pardon](https://images.openai.com/static-rsc-4/KMyqLWHFWBdADmLM2oanXVQI3Uklj-fQcT0Q_PYp-ISk48W8fH7nbLGObCCzyGWJJgHPL38IA1yylqgtFmtooeTn9c9Z0o1_h6zJ9oCbTaQa8mLMTl7l7wOH9fhdhn_7lOB5dbinBFpn0K49JiNwWwJSWqgO5sDR2LNhof6pK88?purpose=inline)
+
+[Nick LaVecchia - Awwwards Honorable Mention](https://images.openai.com/static-rsc-4/5ZVxaSKMRxyEDw0pqooQq4VDV_m_L1O2sR5e4dEDCeZEImWHM4mrZe0jxedOVZB57_A_7To-3XQl3PvAzisOFFwIrBj3G7TENrHXYmW29zt_VUr-8tN0fIdSl4mgi-9RF8ba0nRY6LQ-9xJqmaoNPRp2dSM8G-P2d6oydrSm4rc?purpose=inline)
+
+14
+
+## **4.1. Qué debería tener una galería de alta calidad**
+
+| Elemento           | Recomendación                                                            |
+| ------------------ | ------------------------------------------------------------------------ |
+| Visualización      | Grid editorial o composición tipo masonry controlada.                    |
+| Imagen             | Alta calidad, sin recortes que destruyan la composición original.        |
+| Lightbox           | Ampliación a pantalla completa.                                          |
+| Controles          | Anterior, siguiente, cerrar.                                             |
+| Teclado            | Flechas, Escape y navegación accesible.                                  |
+| Metadatos          | Título, lugar, fecha, descripción y, opcionalmente, equipo.              |
+| Gestión del scroll | Evitar desplazamientos inesperados al cerrar una imagen.                 |
+| Compartir          | URLs que permitan enlazar a una foto o serie concreta cuando sea viable. |
+| Responsive         | Adaptación real de composición, no simplemente reducción de tamaño.      |
+
+## **4.2. La composición de las fotografías**
+
+No utilizaría un grid uniforme de miniaturas cuadradas para todo.
+
+Un fotógrafo necesita que la composición de sus imágenes sea respetada.
+
+[12 stunning photography portfolios examples – Artofit](https://images.openai.com/static-rsc-4/P7ieOcpGpI_OiT1OSI3aWR8CRI81cxiv4m7OOZQUWg_jo1pzX9afdA93j1zot42C14ekS9p1QbSJGZL9duHsVyTIPZ49vwYxGmZfg0lbIh3MjESg6cR8s-XvO3QGYJQkaTKc8nuSmyZeCoVUPKLIof9oABpygDyyhYCS_QZbHkM?purpose=inline)
+
+Fotografías horizontales
+
+Protagonismo en paisajes, arquitectura y escenas panorámicas.
+
+[Street Photography in  Napoli by Leica Ambassador Eolo Perfido](https://images.openai.com/static-rsc-4/Y25ntRiWMtu97gvCtTQVf8NOUSZQJgM0ksxiVxn40_Ss6Y-Izyi4Ssbk0IG5CESHMr1ntG95FcvNBhamJ6hgOmBpmfGqtfSvp3au2Fv32YHQ9SjBwYIegFNRdwr4I_X-nLokZIFwSKh4FmPksIkJqbw4kmRjPFOW0YLuhvh3SRk?purpose=inline)
+
+Fotografías verticales
+
+Permitir composiciones verticales sin recortarlas a formatos horizontales.
+
+### **Composición sugerida**
+
+- Grid editorial flexible: combinación de imágenes grandes y pequeñas.
+- Masonry: especialmente interesante si se prioriza la exploración.
+- Galería secuencial: para series que requieren un orden narrativo.
+- Modo inmersivo: una fotografía por pantalla, cuando la serie lo justifique.
+
+Mi recomendación: no imponer una sola galería para todos los contenidos. Las series de escenas urbanas, arquitectura, retratos o viajes pueden requerir diferentes ritmos visuales.
+
+## **4.3. La fotografía y los metadatos**
+
+La web ya incorpora información interesante en las páginas de viaje: fecha, categoría, equipo fotográfico, textos y descripción de las fotografías. Por ejemplo, en Basilea se indica marzo de 2018 y una Sony ILSE-6000; en Ámsterdam, septiembre de 2013 y una Canon PowerShot SX200 IS.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Carlos González Saavedra+1
+
+
+
+Esto debería convertirse en un sistema de metadatos coherente.
+
+Propondría:
+
+- Título de la fotografía.
+- Lugar.
+- Fecha, si está disponible.
+- Serie.
+- Descripción breve.
+- Equipo, cuando tenga sentido.
+- Autor.
+- Etiquetas temáticas.
+
+No se trata de mostrar toda la información debajo de cada imagen. Se trata de estructurarla correctamente y ofrecerla al usuario cuando la necesite.
+
+# **5. Contenidos y calidad editorial**
+
+## **5.1. Los textos tienen personalidad: no los convertiría en textos SEO genéricos**
+
+Los relatos son uno de los activos más sólidos del sitio.
+
+En las páginas inspeccionadas hay detalles narrativos, observaciones sobre arquitectura, cultura, arte, gastronomía, movilidad y vida cotidiana. El texto de Basilea, por ejemplo, combina la descripción de lugares con observaciones culturales y una reflexión final que conecta con la figura de Helvetia. El de Ámsterdam mezcla arquitectura, museos, música, recorridos urbanos y pequeñas anécdotas.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Carlos González Saavedra+1
+
+
+
+Preservaría ese estilo.
+
+No intentaría sustituirlo por contenidos turísticos convencionales, listas de diez lugares o textos generados para posicionar palabras clave.
+
+### **Lo que sí mejoraría**
+
+| Elemento      | Mejora editorial                                          |
+| ------------- | --------------------------------------------------------- |
+| Introducción  | Crear una apertura memorable de 2–3 líneas.               |
+| Longitud      | Mantener la profundidad, pero mejorar la lectura visual.  |
+| Subtítulos    | Dividir relatos largos en bloques temáticos.              |
+| Fotografía    | Integrar imágenes a lo largo del texto, no solo al final. |
+| Contexto      | Incorporar pequeñas fichas de viaje.                      |
+| Conclusión    | Terminar con una frase que invite a continuar explorando. |
+| Interrelación | Enlazar otros relatos o series relacionados.              |
+
+## **5.2. El contenido debería funcionar como una experiencia multimedia**
+
+Un relato no debería ser únicamente un bloque de texto seguido de una galería.
+
+BASILEA · MARZO 2018
+
+# La Helvetia viajera de Basilea
+
+Una ciudad, un puente, una figura escultórica y una forma de mirar el viaje.
+
+Fotografía de apertura
+
+Introducción breve y fotografía principal.
+
+La ciudad y sus contrastes
+
+Bloque de texto con una fotografía integrada entre párrafos, según el ritmo de la narración.
+
+Imagen intercalada
+
+El viaje continúa
+
+Una nueva sección narrativa con un segundo conjunto de fotografías.
+
+Datos del viaje
+
+Fecha · Localización · Categoría · Equipo
+
+Galería completa
+
+Acceso a la colección fotográfica independiente.
+
+Ejemplo de estructura narrativa y visual, no de contenido actual.
+
+Esto permitiría crear un ritmo de lectura mucho más interesante.
+
+## **5.3. El archivo merece una narrativa propia**
+
+Las fotografías de años anteriores no deberían quedar relegadas a una lista de fechas.
+
+El archivo también cuenta la historia del fotógrafo.
+
+Podría construirse una página titulada:
+
+El tiempo y la mirada
+
+Con una cronología visual que muestre:
+
+- Años.
+- Ciudades.
+- Series.
+- Evolución temática.
+- Fotografía destacada.
+- Colecciones relacionadas.
+
+Esto convierte el archivo en una obra en evolución.
+
+# **6. SEO: posicionamiento y estructura semántica**
+
+Esta sección contiene recomendaciones técnicas que deberán contrastarse con el HTML real, Search Console y las métricas de rastreo.
+
+## **6.1. SEO on-page**
+
+La web dispone de contenido original y páginas temáticas que son potencialmente interesantes para posicionamiento orgánico. Los relatos individuales, por ejemplo, tienen títulos específicos y contenido sustancial, lo cual es una buena base.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Carlos González Saavedra+1
+
+
+
+### **Revisaría página por página:**
+
+| Elemento         | Acción                                                               |
+| ---------------- | -------------------------------------------------------------------- |
+| Title            | Título único, descriptivo y optimizado sin exceso de palabras clave. |
+| Meta description | Resumen atractivo, escrito para humanos.                             |
+| H1               | Un H1 claro que represente el contenido principal.                   |
+| H2/H3            | Estructura jerárquica consistente.                                   |
+| URL              | URLs legibles, estables y descriptivas.                              |
+| Canonical        | Revisar canonicalización de páginas y variantes.                     |
+| Open Graph       | Imágenes y metadatos de compartir correctamente configurados.        |
+| Indexación       | Sitemap, robots.txt, canonicals y estado de indexación.              |
+| Schema           | Datos estructurados adecuados.                                       |
+
+### **Ejemplo de SEO para un relato**
+
+La Helvetia viajera de Basilea | Carlos González Saavedra
+
+[https://carlos-gonzalez-saavedra.vercel.app/viaje/basilea](https://carlos-gonzalez-saavedra.vercel.app/viaje/basilea?utm_source=chatgpt.com)
+
+Un recorrido fotográfico y narrativo por Basilea, sus calles, museos, arquitectura, esculturas y el Rin, a través de una mirada personal.
+
+Ejemplo de snippet SEO propuesto, no el snippet actual verificado de Google.
+
+## **6.2. SEO para fotografía**
+
+Este es un aspecto especialmente importante.
+
+Las fotografías no solo deben ser visualmente atractivas; también deben estar estructuradas de manera que puedan ser comprendidas por los buscadores.
+
+### **Recomendaciones**
+
+- Alt descriptivo y natural para las imágenes.
+- Nombre de archivo descriptivo, cuando sea viable.
+- Contextualización de la fotografía.
+- Metadatos de imagen.
+- Sitemap de imágenes, si procede.
+- Páginas de series con contenido descriptivo.
+- Enlaces internos entre fotografías, series y relatos.
+- Evitar descripciones repetidas o generadas automáticamente sin control.
+
+El texto alternativo no debe ser un mecanismo para insertar palabras clave. Su función principal es describir la imagen y permitir una experiencia accesible.
+
+## **6.3. Datos estructurados**
+
+Consideraría los siguientes tipos de Schema.org, siempre que se ajusten al contenido real:
+
+- `Person` para la presentación del autor.
+- `WebSite` para el sitio.
+- `BreadcrumbList` para la navegación.
+- `Article` o `BlogPosting` para los relatos.
+- `ImageObject` para fotografías, cuando resulte apropiado.
+
+No introduciría datos estructurados indiscriminadamente. Deben reflejar información visible y verificable.
+
+## **6.4. SEO editorial y enlaces internos**
+
+El archivo puede beneficiarse de un sistema de enlaces contextuales.
+
+Ejemplo:
+
+Estás leyendo: La Helvetia viajera de Basilea
+
+También podría interesarte
+
+- Berlín al ocaso del verano
+- El ginebrino juego de escalas
+- Dulce y acompasado vaivén vienés
+- Escenas europeas
+
+Esto ayuda a:
+
+- Descubrir contenido.
+- Incrementar páginas por sesión.
+- Distribuir autoridad interna.
+- Crear relaciones temáticas.
+- Reducir el aislamiento de páginas antiguas.
+
+# **7. Código, arquitectura y rendimiento**
+
+Aquí es importante separar los problemas comprobados de las hipótesis técnicas.
+
+He podido acceder a las páginas y a su contenido navegable, pero no dispongo de una inspección completa del repositorio, del árbol DOM, de los recursos cargados, de las métricas Core Web Vitals ni de una ejecución de pruebas automatizadas.
+
+Por tanto, lo siguiente es una auditoría de arquitectura técnica recomendada y un conjunto de comprobaciones que realizaría sobre el código.
+
+## **7.1. Arquitectura de la aplicación**
+
+La web presenta páginas de viajes con una estructura repetitiva:
+
+- Cabecera.
+- Fotografía principal.
+- Localización.
+- Título.
+- Datos del viaje.
+- Texto.
+- Colección fotográfica.
+- Footer.
+
+Esta repetición sugiere que conviene utilizar una arquitectura de componentes y contenidos estructurados.
+
+Recomendaría un sistema de páginas basado en datos, no páginas montadas manualmente una a una.
+
+### **Arquitectura conceptual**
+
+\#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).info :is(rect,circle,ellipse,polygon,path):where(:not(.label \*)) {fill:#1d2e3e;stroke:#1a3957}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).info [fill="none"]\:where(:not(.label \*)) {fill:none}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).info [stroke="none"]\:where(:not(.label \*)) {stroke:none}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).info :where(text,.label,.nodeLabel) {fill:#539af8;color:#539af8}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).success :is(rect,circle,ellipse,polygon,path):where(:not(.label \*)) {fill:#1d3827;stroke:#194b2d}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).success [fill="none"]\:where(:not(.label \*)) {fill:none}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).success [stroke="none"]\:where(:not(.label \*)) {stroke:none}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).success :where(text,.label,.nodeLabel) {fill:#53b559;color:#53b559}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).warning :is(rect,circle,ellipse,polygon,path):where(:not(.label \*)) {fill:#442d21;stroke:#613721}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).warning [fill="none"]\:where(:not(.label \*)) {fill:none}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).warning [stroke="none"]\:where(:not(.label \*)) {stroke:none}#chatgpt-mermaid-\_r_f3\_ :is(.node,.pele-node).warning :where(text,.label,.nodeLabel) {fill:#ffffff;color:#ffffff}#chatgpt-mermaid-\_r_f3\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica,Apple Color Emoji,Arial,sans-serif,Segoe UI Emoji,Segoe UI Symbol;font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_f3\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_f3\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_f3\_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-\_r_f3\_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_f3\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_f3\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_f3\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_f3\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_f3\_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_f3\_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_f3\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica,Apple Color Emoji,Arial,sans-serif,Segoe UI Emoji,Segoe UI Symbol;font-size:16px;}#chatgpt-mermaid-\_r_f3\_ p{margin:0;}#chatgpt-mermaid-\_r_f3\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica,Apple Color Emoji,Arial,sans-serif,Segoe UI Emoji,Segoe UI Symbol;color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_f3\_ .label text,#chatgpt-mermaid-\_r_f3\_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ .node rect,#chatgpt-mermaid-\_r_f3\_ .node circle,#chatgpt-mermaid-\_r_f3\_ .node ellipse,#chatgpt-mermaid-\_r_f3\_ .node polygon,#chatgpt-mermaid-\_r_f3\_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .rough-node .label text,#chatgpt-mermaid-\_r_f3\_ .node .label text,#chatgpt-mermaid-\_r_f3\_ .image-shape .label,#chatgpt-mermaid-\_r_f3\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_f3\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .rough-node .label,#chatgpt-mermaid-\_r_f3\_ .node .label,#chatgpt-mermaid-\_r_f3\_ .image-shape .label,#chatgpt-mermaid-\_r_f3\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_f3\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_f3\_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_f3\_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_f3\_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-\_r_f3\_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-\_r_f3\_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-\_r_f3\_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-\_r_f3\_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-\_r_f3\_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica,Apple Color Emoji,Arial,sans-serif,Segoe UI Emoji,Segoe UI Symbol;font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_f3\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-\_r_f3\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_f3\_ .icon-shape,#chatgpt-mermaid-\_r_f3\_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-\_r_f3\_ .icon-shape p,#chatgpt-mermaid-\_r_f3\_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-\_r_f3\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_f3\_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-\_r_f3\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_f3\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_f3\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_f3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_f3\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_f3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_f3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_f3\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_f3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_f3\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_f3\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_f3\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_f3\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_f3\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .node rect,#chatgpt-mermaid-\_r_f3\_ .node circle,#chatgpt-mermaid-\_r_f3\_ .node ellipse,#chatgpt-mermaid-\_r_f3\_ .node polygon,#chatgpt-mermaid-\_r_f3\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_f3\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_f3\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2px,2px;}#chatgpt-mermaid-\_r_f3\_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_f3\_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-\_r_f3\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica,Apple Color Emoji,Arial,sans-serif,Segoe UI Emoji,Segoe UI Symbol;}AplicaciónLayout globalHomeViajesArchivo fotográficoSeriesLegal y privacidadPlantilla de viajeDatos del viajeGaleríaVisor de imágenes
+
+Arquitectura conceptual recomendada. No representa el árbol de componentes actual.
+
+### **Estructura de componentes que propondría**
+
+```
+src/
+├── components/
+│   ├── layout/
+│   │   ├── Header
+│   │   ├── Footer
+│   │   ├── Navigation
+│   │   └── PageLayout
+│   ├── photography/
+│   │   ├── PhotoGrid
+│   │   ├── PhotoCard
+│   │   ├── PhotoLightbox
+│   │   └── PhotoMetadata
+│   ├── travel/
+│   │   ├── TravelCard
+│   │   ├── TravelHeader
+│   │   ├── TravelArticle
+│   │   └── RelatedTravel
+│   └── ui/
+│       ├── Button
+│       ├── Breadcrumbs
+│       └── SectionHeading
+├── content/
+│   ├── journeys/
+│   └── series/
+├── pages/
+└── styles/
+```
+
+Es un ejemplo orientativo, no una prescripción de framework ni de estructura exacta.
+
+## **7.2. Gestión del contenido**
+
+En un proyecto de fotografía y relatos, el contenido debería estar desacoplado de la presentación.
+
+Un viaje debería poder definirse mediante datos como:
+
+```
+{
+  "slug": "basilea",
+  "title": "La Helvetia viajera de Basilea",
+  "location": "Basilea, Suiza",
+  "date": "2018-03",
+  "category": "Europa",
+  "equipment": "Sony ILSE-6000",
+  "cover": "cover-image",
+  "photos": [],
+  "sections": []
+}
+```
+
+Esto permite reutilizar las plantillas y mantener una estructura coherente.
+
+### **Beneficios**
+
+- Menos código duplicado.
+- Menos errores de mantenimiento.
+- Mejor control de metadatos.
+- Gestión más sencilla del contenido.
+- Posibilidad de automatizar el sitemap.
+- Mejores relaciones entre colecciones.
+- Facilidad para añadir nuevos viajes.
+- Mayor consistencia en el SEO.
+
+## **7.3. Gestión de imágenes**
+
+La gestión de imágenes debería ser una de las prioridades técnicas.
+
+Las fotografías son el elemento de mayor valor visual del proyecto y, probablemente, el principal factor de peso de sus páginas.
+
+### **Revisaría:**
+
+| Comprobación     | Solución recomendada                                         |
+| ---------------- | ------------------------------------------------------------ |
+| Formato          | WebP o AVIF cuando el flujo y los navegadores lo permitan.   |
+| Resolución       | Generar variantes según el tamaño de visualización.          |
+| Responsive       | Usar `srcset` y `sizes`.                                     |
+| Lazy loading     | En imágenes fuera de la zona inicial.                        |
+| Imagen principal | Evitar lazy loading si es la imagen LCP.                     |
+| Dimensiones      | Definir width y height o ratio para evitar saltos.           |
+| CDN              | Aprovechar correctamente el CDN y sus transformaciones.      |
+| Compresión       | Calidad visual adecuada sin exceso de bytes.                 |
+| Miniaturas       | No cargar originales de alta resolución para grids pequeños. |
+
+### **Estrategia de carga**
+
+1\. Imagen de portada
+
+Prioridad de carga. Tamaño adecuado al viewport. Evitar retrasos.
+
+2\. Imágenes visibles
+
+Carga inmediata o anticipada según la posición.
+
+3\. Imágenes inferiores
+
+Lazy loading.
+
+4\. Lightbox
+
+Cargar una versión de mayor resolución al abrir la imagen, cuando sea posible.
+
+### **Un error que evitaría**
+
+No cargar 25 fotografías de 4000 píxeles de ancho para mostrar 25 miniaturas de 300 píxeles.
+
+Esto puede penalizar:
+
+- Consumo de datos.
+- Tiempo de carga.
+- Rendimiento en móviles.
+- Coste de transferencia.
+- Experiencia de usuario.
+
+## **7.4. Core Web Vitals**
+
+No he medido los valores reales de esta web. Estos serían los objetivos de referencia que usaría para evaluar su rendimiento.
+
+| Métrica | Objetivo |
+| ------- | -------- |
+| LCP     | ≤ 2,5 s  |
+| INP     | ≤ 200 ms |
+| CLS     | ≤ 0,1    |
+
+Umbrales de referencia de Core Web Vitals para una experiencia considerada buena, evaluados en el percentil 75.
+
+### **Problemas que investigaría**
+
+- Hero demasiado pesado.
+- Imágenes sin dimensiones.
+- Fuentes que bloquean la renderización.
+- JavaScript innecesario.
+- Animaciones excesivas.
+- Componentes de galería que cargan todas las imágenes simultáneamente.
+- Dependencias externas innecesarias.
+- Carga de imágenes fuera de pantalla.
+- Re-renderizados evitables.
+- Problemas de hidratación, si se utiliza un framework con hidratación.
+
+### **Herramientas para verificar**
+
+- Google PageSpeed Insights.
+- Chrome DevTools.
+- WebPageTest.
+- Google Search Console.
+
+# **8. Accesibilidad (WCAG)**
+
+La accesibilidad es una de las áreas que considero necesario revisar en profundidad, especialmente porque las galerías de fotografía suelen incorporar interacciones visuales que pueden dificultar la navegación con teclado o lectores de pantalla.
+
+No puedo afirmar que existan incumplimientos concretos sin probar los elementos.
+
+## **8.1. Comprobaciones prioritarias**
+
+| Elemento    | Comprobación                                      |
+| ----------- | ------------------------------------------------- |
+| Contraste   | Texto, botones, metadatos y enlaces.              |
+| Alt         | Descripción de imágenes significativas.           |
+| Teclado     | Todos los elementos interactivos accesibles.      |
+| Focus       | Indicador visible y consistente.                  |
+| Lightbox    | Apertura, navegación y cierre accesibles.         |
+| Semántica   | Uso correcto de headings, landmarks y enlaces.    |
+| Formularios | Labels, errores y estados accesibles, si existen. |
+| Movimiento  | Respeto a `prefers-reduced-motion`.               |
+| Responsive  | Tamaño de targets táctiles.                       |
+| Zoom        | Lectura a 200% sin pérdida de contenido.          |
+
+## **8.2. La galería debería ser accesible**
+
+El lightbox necesita una implementación especialmente cuidadosa.
+
+Debería:
+
+1. Abrirse mediante un botón.
+2. Tener un nombre accesible.
+3. Gestionar correctamente el foco.
+4. Permitir cerrar con Escape.
+5. Permitir navegación mediante teclado.
+6. Evitar que el foco se pierda fuera del modal.
+7. Devolver el foco al elemento original al cerrar.
+8. Permitir que los lectores de pantalla identifiquen la imagen y su descripción.
+9. Evitar que el contenido de fondo se navegue mientras está abierto.
+
+## **8.3. Contraste**
+
+Los textos de metadatos, los enlaces discretos y los textos sobre fotografías son los elementos que revisaría con especial atención.
+
+La elegancia no debe depender de un contraste insuficiente.
+
+Una interfaz minimalista puede ser plenamente accesible.
+
+# **9. SEO técnico, seguridad y mantenimiento**
+
+## **9.1. URLs y estructura de navegación**
+
+La ruta `/viaje/basilea` es una URL comprensible y descriptiva.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Carlos González Saavedra
+
+
+
+Mantendría un sistema similar, estable y consistente.
+
+Revisaría:
+
+- Canonicalización.
+- Redirecciones.
+- URLs de galerías.
+- Rutas de series.
+- Enlaces rotos.
+- Sitemap.
+- Robots.txt.
+- Indexación de páginas.
+- Paginación, si existe.
+-
+
+404.
+
+1) Navegación mediante breadcrumbs.
+
+## **9.2. Seguridad**
+
+No he realizado una prueba de penetración ni una inspección de cabeceras, por lo que no atribuyo vulnerabilidades al sitio.
+
+Verificaría:
+
+- HTTPS.
+- Cabeceras de seguridad.
+- CSP (Content Security Policy).
+- Protección de dependencias.
+- Actualización del framework.
+- Protección frente a XSS.
+- Tratamiento de datos en componentes dinámicos.
+- Configuración de Vercel.
+- Gestión de secrets.
+- Permisos de servicios externos.
+
+## **9.3. Mantenimiento del proyecto**
+
+Recomendaría una pequeña batería automatizada de controles:
+
+- Validación de enlaces.
+- Validación de contenido.
+- Validación de metadatos.
+- Pruebas de rutas.
+- Pruebas responsive.
+- Pruebas de accesibilidad.
+- Pruebas de rendimiento.
+- Control de errores de imágenes.
+
+Esto es especialmente importante si la web va a crecer durante años.
+
+# **10. Footer, identidad personal y redes**
+
+El footer actual incluye la identidad CGS, una frase sobre la mirada contemplativa, redes sociales y enlaces legales.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Fotografía & Relatos de Viaje
+
+
+
+La frase:
+
+> Una mirada entregada a la quietud contemplativa de un teatro abierto, donde la vida misma es el espectáculo más cautivador.
+
+Tiene personalidad y aporta una idea estética.
+
+La conservaría, pero revisaría su integración en el conjunto.
+
+### **Mejoraría el footer con:**
+
+- Una presentación breve del autor.
+- Un acceso destacado a fotografía.
+- Un acceso destacado a relatos.
+- Enlaces sociales.
+- Copyright.
+- Privacidad.
+- Aviso legal.
+- Un enlace de regreso al inicio.
+- Una estructura más limpia y legible.
+
+No añadiría formularios de contacto ni funcionalidades comerciales innecesarias si la web es un proyecto personal y no las necesita.
+
+# **11. Aviso legal y privacidad**
+
+He inspeccionado el aviso legal disponible en `/aviso-legal`.
+
+El documento incluye apartados de propiedad intelectual, uso de imágenes, responsabilidad y protección de datos, y afirma que el sitio no recopila datos personales de los usuarios de forma automatizada.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://carlos-gonzalez-saavedra.vercel.app\&sz=32)
+
+Carlos González Saavedra
+
+
+
+Esta afirmación merece una revisión técnica y jurídica.
+
+No porque haya comprobado que se recopilen datos, sino porque una web puede incorporar tratamientos indirectos a través de servicios externos.
+
+### **Revisaría si existen:**
+
+- Cookies.
+- Analítica.
+- Hosting y logs.
+- Servicios CDN.
+- Servicios de terceros.
+- Integraciones sociales.
+- Embeds.
+- Datos de navegación.
+- Formularios.
+- Identificadores técnicos.
+
+Si existe tratamiento de datos personales, la política de privacidad debería explicar de forma adecuada:
+
+- Responsable.
+- Finalidad.
+- Base jurídica.
+- Categorías de datos.
+- Destinatarios.
+- Proveedores.
+- Plazos de conservación.
+- Derechos.
+- Contacto.
+- Transferencias internacionales, cuando proceda.
+
+### **El aviso legal actual**
+
+El texto es conciso y adecuado como punto de partida, pero la declaración de ausencia de recopilación automatizada no debería mantenerse sin contrastarla con la configuración real de la web y de los servicios utilizados.
+
+No puedo determinar, a partir de la inspección realizada, si la política de privacidad existente es completa o si la web cumple todas las obligaciones aplicables.
+
+# **12. Matriz de prioridades**
+
+Esta es la parte más importante de la auditoría: qué haría primero y qué dejaría para más adelante.
+
+P0 · Prioridad inmediata
+
+Mejoras con impacto directo en experiencia, calidad y rendimiento
+
+1. Revisar el rendimiento de las imágenes y la carga de las galerías.
+2. Auditar accesibilidad de navegación, galerías y lightbox.
+3. Mejorar la jerarquía visual de la página principal.
+4. Verificar SEO técnico básico: titles, metas, indexación y sitemap.
+5. Comprobar el funcionamiento de todas las rutas y enlaces principales.
+
+P1 · Alta prioridad
+
+Mejoras de arquitectura y experiencia
+
+1. Rediseñar el sistema de tarjetas de viajes.
+2. Reorganizar la navegación del archivo fotográfico.
+3. Mejorar las páginas de relatos con una estructura editorial.
+4. Introducir enlaces internos entre relatos, series y fotografías.
+5. Unificar componentes, metadatos y plantillas.
+
+P2 · Evolución
+
+Mejoras que aportan sofisticación y diferenciación
+
+1. Implementar un archivo fotográfico filtrable.
+2. Crear una experiencia inmersiva para las galerías.
+3. Desarrollar una cronología visual del archivo.
+4. Incorporar navegación por localización o mapa fotográfico.
+5. Reforzar la presentación del autor y su identidad editorial.
+
+# **13. Valoración por áreas**
+
+Estas puntuaciones son una evaluación editorial propia, no métricas automatizadas.
+
+| Área                   | Nota   | Evaluación                              |
+| ---------------------- | ------ | --------------------------------------- |
+| Identidad              | 8,5/10 | Muy buena base                          |
+| Contenido              | 9/10   | Uno de los mayores activos              |
+| Diseño visual          | 7,5/10 | Puede elevarse bastante                 |
+| UX                     | 7/10   | Mejorar navegación y descubrimiento     |
+| Galerías               | 7,5/10 | Potencial de experiencia inmersiva      |
+| SEO                    | 7/10   | Potencial técnico y editorial           |
+| Accesibilidad          | N/D    | Pendiente de pruebas reales             |
+| Rendimiento            | N/D    | Pendiente de medición                   |
+| Arquitectura de código | N/D    | Pendiente de inspección del repositorio |
+
+# **7,8/10**
+
+Valoración estética y editorial global
+
+La puntuación representa mi evaluación del proyecto como experiencia visual y editorial a partir de la inspección accesible, no una valoración de la calidad del código ni de los datos de rendimiento.
+
+# **14. Mi propuesta de evolución: tres fases**
+
+Fase 1 — Refinamiento
+
+1–2 semanas de trabajo orientativo, dependiendo de la implementación.
+
+- Mejorar portada y jerarquía.
+- Optimizar imágenes.
+- Revisar SEO técnico.
+- Corregir detalles de navegación.
+- Auditar accesibilidad.
+- Mejorar las tarjetas.
+
+Fase 2 — Rediseño editorial
+
+2–4 semanas orientativas.
+
+- Nueva composición de la home.
+- Plantillas de relatos.
+- Diseño de galerías.
+- Sistema de componentes.
+- Metadatos consistentes.
+- Archivo mejor estructurado.
+
+Fase 3 — Archivo fotográfico
+
+2–4 semanas orientativas.
+
+- Filtros.
+- Cronología.
+- Colecciones.
+- Relaciones entre fotografías.
+- Mapa fotográfico, si aporta valor.
+- Experiencia inmersiva.
+
+Los plazos son estimaciones de planificación, no estimaciones de esfuerzo basadas en el código existente.
+
+# **15. Referencias visuales que exploraría**
+
+No para copiar diseños, sino para estudiar composición, navegación, jerarquía, ritmo y presentación fotográfica.
+
+[LFI Gallery | Leica Camera US](https://images.openai.com/static-rsc-4/tgu75fStbcOUjodoPvnyk8xJRUW4aqotPGWRPSNeY1qkg8warxSA1A-YBJG_TLtlooF3q2xcdkZsDsbEXFraEYJNcUp6YZND__SWHLfyTQXCDSSo8JxtEE_grV17yrhDMth6bciwIHd3wormrknK3fH0k0C0_L6b5G6RQviq0-4?purpose=inline)
+
+Leica
+
+Fotografía como experiencia premium y presentación visual.
+
+[Magnum Photos Explore Photo Interface :: Behance](https://images.openai.com/static-rsc-4/i_Kei6KAkE9m-2jtHu-6zk_DIL2BYOk8nGj9Cu8Pkbja4BH9qKaSJch1NXd4pF52VK0sS1sIVTpn-G1Ch63gqRLlL95jXLJ0ZHb9PxFKi1WqOuO7y_TTQ6l8iuR5jdCTJvSVeGmhOr_6blrFy23E3N6Vf5vo-yp0OBQSe4iWy3Q?purpose=inline)
+
+Magnum Photos
+
+Archivo, narrativa y organización de colecciones.
+
+[Best Photography Websites | Photo Article](https://images.openai.com/static-rsc-4/OCh91PdrXmwfI2w6_bEEKhMhojZU-F0SCelLM7FYbk1jyLcDu4GDfcP7fA3dshYi4WoYplg9LV5NNnIPiXfTq07B3hXzQfdNinaT5BHvcwBQfns2AgwyxnJDhdlFXvI1CfpcTuy0pju-7YVTKNDyDFZKe0wdqY8Bkn-RBoDEPhU?purpose=inline)
+
+Aperture
+
+Estética editorial, tipografía y ritmo visual.
+
+[Simple & Minimal Websites: 25+ Inspiring Examples (2026)](https://images.openai.com/static-rsc-4/2KJxAfStLX4gKLWSdJrf_lkXAxrLy6zpyIeYnfqTyqbFB66-dn_Zynte6P6BWfej7D9r17kc8te95hzi1b37nSZ9guIrjFJknbvPZVJPAmo8-6fciL_t24ZKVrrmkZxOXqMuFifXdWE8DwPZVsspE2paonB9CQG10QTOmThRxBQ?purpose=inline)
+
+Portfolios de fotografía de autor
+
+Minimalismo, composición, imagen y espacio.
+
+# **16. Qué haría si tuviera que rediseñarla mañana**
+
+Mi decisión sería mantener la esencia, pero cambiar la forma en que el visitante la experimenta.
+
+Mantendría
+
+- La voz literaria.
+- Las fotografías.
+- Los relatos.
+- El archivo histórico.
+- La identidad CGS.
+- La relación entre fotografía y viaje.
+- La sencillez conceptual.
+
+  Transformaría
+- La jerarquía visual.
+- La portada.
+- Las tarjetas.
+- La organización del archivo.
+- La experiencia de las galerías.
+- La navegación entre contenidos.
+- La integración del texto y la imagen.
+- La optimización técnica.
+
+La idea central que perseguiría:
+
+# Una web que no se limite a mostrar fotografías, sino que invite a detenerse a mirar.
+
+Menos catálogo. Más mirada.\
+\
+&#x20; Menos acumulación. Más selección.\
+\
+&#x20; Menos interfaz. Más experiencia.
+
+Creo que la web tiene un potencial considerable para convertirse en un portfolio fotográfico editorial muy sólido. El contenido ya existe y tiene personalidad. No necesita perder su carácter ni volverse artificialmente comercial. Necesita una presentación más sofisticada, una mejor arquitectura de descubrimiento y una experiencia visual que esté a la altura de las fotografías.
+
+Si quieres, puedo dar el siguiente paso y elaborar un **rediseño completo de la web, página por página, con una propuesta visual concreta, estructura de navegación, wireframes, tipografías, paleta, componentes y recomendaciones técnicas para implementarlo directamente**.

@@ -131,7 +131,7 @@ export const Home = () => {
                 <div className="space-y-6 flex-grow reveal-on-scroll">
                   <p className="text-gold text-[10px] uppercase tracking-[0.5em]">El Autor</p>
                   <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl">Carlos González Saavedra</h2>
-                  <div className="space-y-6 text-white/50 leading-relaxed text-sm md:text-base font-light">
+                  <div className="space-y-6 text-white/75 leading-relaxed text-sm md:text-base font-light">
                     <p>
                       La fotografía y los viajes son formas de meditación en tránsito. El cuerpo se desplaza temporalmente, y la mente se sumerge en un estado de concentrada atención, dispuesta a descubrir la cotidiana belleza que cada lugar ofrece, generoso, a quien sabe observar con paciencia y apertura.
                     </p>

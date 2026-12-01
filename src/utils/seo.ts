@@ -140,3 +140,39 @@ export function buildReviewSeoData(viaje: Partial<Viaje>) {
     jsonLd,
   };
 }
+
+export function getRelatedChronicles<T extends Partial<Viaje> & { id: string }>(
+  current: Partial<Viaje> & { id: string },
+  allItems: T[],
+  limit = 3
+): T[] {
+  const currentIsThematic = isThematicGallery(current);
+  const currentIndex = allItems.findIndex(
+    (item) => item.id.toLowerCase() === current.id.toLowerCase()
+  );
+
+  const candidates = allItems.filter(
+    (item) => item.id.toLowerCase() !== current.id.toLowerCase()
+  );
+
+  if (candidates.length <= limit) return candidates;
+
+  // Orden circular determinista empezando tras el elemento actual para variar recomendaciones entre páginas
+  const startOffset = currentIndex >= 0 ? currentIndex : 0;
+  const rotated = candidates.map((_, i) => candidates[(startOffset + i) % candidates.length]);
+
+  const scored = rotated.map((item, order) => {
+    let score = 0;
+    const itemIsThematic = isThematicGallery(item);
+    if (itemIsThematic === currentIsThematic) score += 4;
+    if (current.categoria && item.categoria === current.categoria) score += 2;
+    const idx = allItems.findIndex((x) => x.id === item.id);
+    if (currentIndex >= 0 && idx >= 0 && Math.abs(idx - currentIndex) <= 2) {
+      score += 1;
+    }
+    return { item, score, order };
+  });
+
+  scored.sort((a, b) => b.score - a.score || a.order - b.order);
+  return scored.slice(0, limit).map((entry) => entry.item);
+}

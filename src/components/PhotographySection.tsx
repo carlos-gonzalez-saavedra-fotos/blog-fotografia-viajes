@@ -44,7 +44,7 @@ export const PhotographySection = () => {
             >
               <Link
                 to={`/viaje/${photo.id}`}
-                className="block relative group cursor-pointer overflow-hidden rounded-sm bg-neutral-950 aspect-[4/3]"
+                className="block relative group cursor-pointer overflow-hidden rounded-sm bg-neutral-950 aspect-[4/3] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
               >
                 <img 
                   src={getOptimizedImageUrl(photo.url, { width: 600, height: 450, crop: 'fill' })} 
@@ -54,14 +54,14 @@ export const PhotographySection = () => {
                   referrerPolicy="no-referrer"
                   width={600}
                   height={450}
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out" 
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-focus-visible:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out" 
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
                   <p className="text-gold text-[10px] uppercase tracking-widest mb-1 font-medium">{photo.ubicacion}</p>
                   <h4 className="font-serif text-xl md:text-2xl text-white mb-3 tracking-tight">{photo.titulo}</h4>
                   
-                  <div className="flex items-center justify-between text-white/60 text-xs font-light pt-3 border-t border-white/10">
-                    <span className="text-[11px] tracking-wider text-white/70">
+                  <div className="flex items-center justify-between text-white/80 text-xs font-light pt-3 border-t border-white/15">
+                    <span className="text-[11px] tracking-wider text-white/80">
                       {photo.fecha || ''}
                       {photo.fotosCount ? ` · ${photo.fotosCount} fotos` : ''}
                     </span>

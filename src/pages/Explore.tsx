@@ -208,43 +208,54 @@ export const Explore = () => {
 
         <div className="max-w-2xl mx-auto mb-16">
           <div className="relative">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-white/30" size={20} />
+            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-white/60" size={20} aria-hidden="true" />
             <input 
               type="text"
+              aria-label="Buscar fotografías por lugar o etiqueta"
               placeholder="Busca por lugar, etiqueta..."
               value={searchQuery}
               onChange={(e) => { setSearchQuery(e.target.value); setSelectedTag(null); }}
-              className="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-12 pr-6 text-white focus:outline-none focus:border-gold/50"
+              className="w-full bg-white/5 border border-white/15 rounded-full py-4 pl-12 pr-6 text-white placeholder:text-white/55 focus:outline-none focus:border-gold focus-visible:ring-2 focus-visible:ring-gold"
             />
           </div>
         </div>
 
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-4 mb-20">
           {tagCloud.map(tag => (
-            <button key={tag.name} onClick={() => { setSelectedTag(selectedTag === tag.name ? null : tag.name); setSearchQuery(''); }}
-              className={`transition-all hover:text-gold ${selectedTag === tag.name ? 'text-gold scale-110' : 'text-white/40'}`}
+            <button
+              key={tag.name}
+              type="button"
+              onClick={() => { setSelectedTag(selectedTag === tag.name ? null : tag.name); setSearchQuery(''); }}
+              aria-pressed={selectedTag === tag.name}
+              className={`transition-all hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm px-1 ${selectedTag === tag.name ? 'text-gold scale-110' : 'text-white/65'}`}
               style={{ fontSize: `${tag.size}rem` }}>
               {tag.name}
             </button>
           ))}
         </div>
 
-        <div ref={resultsRef} className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+        <div ref={resultsRef} className="columns-2 md:columns-4 lg:columns-5 gap-4">
           {filteredPhotos.map((photo, index) => (
-            <figure key={index} className="m-0 cursor-zoom-in group transition-transform duration-300 hover:scale-[1.02]" onClick={() => setSelectedPhotoIndex(index)}>
-              <div className="aspect-square bg-white/5 overflow-hidden mb-2">
-                <img 
-                  src={getOptimizedImageUrl(photo.url, { width: 360, height: 360, crop: 'fill' })} 
-                  alt={photo.alt || photo.caption || photo.titulo} 
-                  width={300}
-                  height={300}
-                  loading="lazy" 
-                  decoding="async"
-                  referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" 
-                />
-              </div>
-              <figcaption className="text-white/60 text-[10px] italic line-clamp-2 leading-relaxed">{photo.caption}</figcaption>
+            <figure key={photo.url} className="m-0 mb-4 break-inside-avoid">
+              <button
+                type="button"
+                onClick={() => setSelectedPhotoIndex(index)}
+                aria-label={`Ampliar fotografía: ${photo.alt || photo.caption || photo.titulo}`}
+                className="block w-full text-left cursor-zoom-in group transition-transform duration-300 hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+              >
+                <div className="bg-white/5 overflow-hidden mb-2">
+                  <img 
+                    src={getOptimizedImageUrl(photo.url, { width: 600, crop: 'limit' })} 
+                    alt={photo.alt || photo.caption || photo.titulo} 
+                    width={600}
+                    loading="lazy" 
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-auto block object-contain grayscale group-hover:grayscale-0 group-focus-visible:grayscale-0 transition-all duration-700" 
+                  />
+                </div>
+                <figcaption className="text-white/75 text-[11px] italic line-clamp-2 leading-relaxed">{photo.caption}</figcaption>
+              </button>
             </figure>
           ))}
         </div>
