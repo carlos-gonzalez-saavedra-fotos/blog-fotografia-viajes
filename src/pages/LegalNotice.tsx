@@ -1,8 +1,16 @@
+import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
 import { Footer } from '../components/Footer';
 
 export const LegalNotice = () => {
+  const { pathname, key } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname, key]);
+
   return (
     <div className="min-h-screen bg-black text-white pt-32 flex flex-col justify-between">
       <Helmet htmlAttributes={{ lang: 'es' }}>

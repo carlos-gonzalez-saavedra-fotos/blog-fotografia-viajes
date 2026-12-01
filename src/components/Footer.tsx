@@ -52,8 +52,20 @@ export const Footer = () => {
       <div className="max-w-7xl mx-auto mt-24 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-white/55">
         <p>© 2026 Carlos González Saavedra. Todos los derechos reservados.</p>
         <div className="flex gap-8">
-          <Link to="/aviso-legal" className="hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm">Aviso Legal</Link>
-          <Link to="/aviso-legal" className="hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm">Privacidad</Link>
+          <Link
+            to="/aviso-legal"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm"
+          >
+            Aviso Legal
+          </Link>
+          <Link
+            to="/aviso-legal"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm"
+          >
+            Privacidad
+          </Link>
         </div>
       </div>
     </footer>
